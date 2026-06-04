@@ -1,0 +1,14 @@
+/*=======================
+	COUNTER DEMO
+=========================
+Description:
+	This is counter demo that counts from 0-15 with
+	active-LOW reset.
+	
+Design Engineer:
+	Axel Nazir M. Belnas
+	
+Date:
+	6/4/2026
+------------------------*/
+

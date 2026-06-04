@@ -1,0 +1,11 @@
+//////// Clock-Divider
+
+module clk_div(clk_in, clk_out);
+    // ports
+    input clk_in;
+    input clk_out
+
+    // clock divider
+    parameter TICKS = 25_000_000;
+    reg [24:0] cnt = 25'b0;
+endmodule
